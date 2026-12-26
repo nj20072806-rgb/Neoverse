@@ -1,0 +1,6 @@
+{
+  "name": "NEONVERSE",
+  "description": "NEONVERSE — Futuristic cyberpunk-inspired college tech, gaming, and cultural festival.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
